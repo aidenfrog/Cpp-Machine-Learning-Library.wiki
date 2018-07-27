@@ -10,4 +10,9 @@
 `Matrix(int row, int col, double** data)` - Initializes a 'row' x 'col' matrix with wraped values 'data'  
 
 ## Modifier Functions
-'void set(int x, int y, double val)' - sets the value at position (`x`, `y`) with `val`  
+`void set(int x, int y, double val)' - sets the value at position (`x`, `y`) with `val`  
+
+`void setRow(double* r, int loc)` - sets the row at position `loc` to `r`  
+
+`void setRow(Matrix r, int loc)` - sets the row(s) starting at position `loc` to `r`
+ 
